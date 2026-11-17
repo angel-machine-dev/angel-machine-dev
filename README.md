@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi there, I'm Angel 👋
 
-<!--
-**angel-machine-dev/angel-machine-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **IT & Systems Support Graduate** | 🐍 **Python & AI/ML** | 🌐 **Web Development & Data Analytics**
 
-Here are some ideas to get you started:
+I am a technology enthusiast based in Thessaloniki, Greece, with a background in **IT Systems, Applications & Network Support** and certifications in **Python** and **Intro to AI/Machine Learning** (Kaggle). I am currently expanding my stack through Cisco Networking Academy courses in **Responsive Web Design (HTML/CSS)**, **JavaScript**, and **Data Analytics**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Learning Path
+
+- **Languages & Core:** Python, JavaScript (in progress), HTML5, CSS3, SQL
+- **Data & AI:** Data Analysis, Machine Learning Fundamentals (Kaggle Certified)
+- **Systems & Networking:** IT Support, Troubleshooting, Network Administration
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebooks
+
+---
+
+### 🚀 Current Focus
+- Building responsive web projects & JavaScript mini-apps
+- Exploring data analytics workflows and Python automation
+- Open to **Remote** opportunities in Junior Development, Technical Support, or Data Operations
+
+---
+
+### 📫 Connect with me
+- 💼 **LinkedIn:** https://www.linkedin.com/in/theodora-beleveti-2a0947158/
